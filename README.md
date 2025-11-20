@@ -1,4 +1,4 @@
-# Frontend Developer Assignment - Completed Scaffold
+# Frontend Developer Assignment 
 
 This repository contains a simple scalable starter for the assignment:
 
